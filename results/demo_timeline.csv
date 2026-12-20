@@ -1,0 +1,13 @@
+id,start_sec,replay_sec,end_sec,actual,predicted,match
+TS01,0.0,1.7,5.1,Spiral,Spiral,True
+TS02,5.1,6.133,8.2,Spiral,InaBauer,False
+TS03,8.2,9.633,12.5,Spiral,Jump,False
+TS04,12.5,13.9,16.7,Spiral,Spiral,True
+TJ01,16.7,20.5,24.433,Jump,Jump,True
+TJ02,24.433,27.633,31.567,Jump,Jump,True
+TJ03,31.567,34.067,38.067,Jump,InaBauer,False
+TJ04,38.067,40.6,44.533,Jump,Jump,True
+TI01,44.533,46.7,50.7,InaBauer,InaBauer,True
+TI02,50.7,53.7,57.7,InaBauer,InaBauer,True
+TI03,57.7,59.833,63.767,InaBauer,InaBauer,True
+TI04,63.767,65.8,69.8,InaBauer,Jump,False

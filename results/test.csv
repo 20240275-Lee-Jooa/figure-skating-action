@@ -1,0 +1,13 @@
+id,actual,predicted,confidence,correct,Spiral,Jump,InaBauer,w1,w2,w3
+TS01,Spiral,Spiral,0.58001,True,0.58001,0.00639,0.4136,InaBauer,Spiral,Spiral
+TS02,Spiral,InaBauer,0.87611,False,0.09443,0.02946,0.87611,InaBauer,InaBauer,InaBauer
+TS03,Spiral,Jump,0.66627,False,0.22558,0.66627,0.10814,Jump,Jump,Spiral
+TS04,Spiral,Spiral,0.99568,True,0.99568,0.00039,0.00393,Spiral,Spiral,Spiral
+TJ01,Jump,Jump,0.68718,True,0.00012,0.68718,0.3127,InaBauer,Jump,Jump
+TJ02,Jump,Jump,0.72486,True,9e-05,0.72486,0.27505,InaBauer,Jump,Jump
+TJ03,Jump,InaBauer,0.62436,False,0.00039,0.37525,0.62436,Jump,InaBauer,InaBauer
+TJ04,Jump,Jump,0.60124,True,0.00026,0.60124,0.39849,InaBauer,Jump,Jump
+TI01,InaBauer,InaBauer,0.73874,True,0.00045,0.2608,0.73874,InaBauer,InaBauer,Jump
+TI02,InaBauer,InaBauer,0.95402,True,0.00016,0.04583,0.95402,InaBauer,InaBauer,InaBauer
+TI03,InaBauer,InaBauer,0.69137,True,0.00031,0.30832,0.69137,InaBauer,InaBauer,Jump
+TI04,InaBauer,Jump,0.77823,False,0.00068,0.77823,0.22109,Jump,Jump,Jump

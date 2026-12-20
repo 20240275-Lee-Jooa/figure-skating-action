@@ -1,0 +1,16 @@
+seed,mask,epoch,correct,macro_f1,errors
+42,xyz_only,9,6,1.0,
+42,hip_only,9,5,0.82222,I01
+42,both,9,6,1.0,
+43,xyz_only,9,4,0.66667,J01 I01
+43,hip_only,9,5,0.82222,I01
+43,both,9,5,0.82222,I01
+44,xyz_only,9,5,0.82222,I01
+44,hip_only,9,5,0.82222,I01
+44,both,9,5,0.82222,I01
+45,xyz_only,9,4,0.66667,J01 I01
+45,hip_only,9,5,0.82222,I01
+45,both,9,5,0.82222,I01
+46,xyz_only,9,5,0.82222,I01
+46,hip_only,9,5,0.82222,I01
+46,both,9,5,0.82222,I01

@@ -1,0 +1,7 @@
+id,actual,predicted,confidence,correct,Spiral,Jump,InaBauer,w1,w2,w3
+S01,Spiral,Spiral,0.99769,True,0.99769,7e-05,0.00225,Spiral,Spiral,Spiral
+S04,Spiral,Spiral,0.99986,True,0.99986,2e-05,0.00011,Spiral,Spiral,Spiral
+J01,Jump,Jump,0.56434,True,0.00131,0.56434,0.43435,Jump,InaBauer,Jump
+J04,Jump,Jump,0.67057,True,0.00457,0.67057,0.32486,Jump,InaBauer,Jump
+I01,InaBauer,InaBauer,0.51615,True,0.00178,0.48206,0.51615,InaBauer,InaBauer,Jump
+I07,InaBauer,InaBauer,0.9193,True,0.00043,0.08027,0.9193,InaBauer,InaBauer,InaBauer
